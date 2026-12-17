@@ -1,0 +1,40 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+
+# Node / React
+node_modules/
+dist/
+build/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Python virtual environments
+backend/.venv/
+
+# Python cache
+backend/**/__pycache__/
+
+# Test files
+backend/downloaded_test.txt
+backend/verified_download.txt
+backend/test_upload.txt
+backend/b2_check.py
+backend/b2_test.py
+
+# Frontend generated files
+frontend/node_modules/
+frontend/dist/
+
+# Backup files
+backup/
